@@ -9,6 +9,9 @@ jobs:
     steps:
       - name: Checkout Code
         uses: actions/checkout@v7
+        with:
+          repository: CarlosCaravanTsz/github-actions-course-example-e2e
+          ref: master
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
