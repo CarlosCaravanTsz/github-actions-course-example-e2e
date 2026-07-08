@@ -10,6 +10,9 @@ jobs:
   e2e:
     runs-on: ubuntu-latest
     steps:
+      - name: Print Github owner and repo
+        run: |
+          echo "Github owner and repo: ${{ github.repository }}"
       - name: Checkout Code
         uses: actions/checkout@v7
         with:
