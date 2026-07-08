@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/CarlosCaravanTsz/github-actions-course-example-e2e#readme",
   "devDependencies": {
-    "cypress": "13.6.1"
+    "cypress": "15.18.1"
   }
 }
